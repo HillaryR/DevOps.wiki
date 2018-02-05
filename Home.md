@@ -19,7 +19,7 @@ Ability to start from zero and stop with all functioning well.Both the infrastru
 
 4.Rollback Capability:
 
-Their are several deployment strategies that can be taken to ensure this can be achieved.Below are the known deplyment patterns.
+Their are several deployment strategies that can be taken to ensure this can be achieved.Below are the known deployment patterns.
 a.Blue-green Deployments
 b.Canary Deployments
 c.Rolling Deployments
